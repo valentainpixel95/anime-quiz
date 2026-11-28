@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Anime Quiz</title>
+</head>
+<body>
+    <main>
+
+        <section class="start-screen">
+            
+            <!-- Schermata iniziale -->
+
+            <h1>ANIME QUIZ</h1>
+            <p>Appassionato di anime? Che tu sia un abbonato Crunchyroll o un pirata del web, mettiti alla prova con questo quiz e scopri quanto ne sai davvero sugli anime!</p>
+            <button id="start-quiz" class="primary-button">START QUIZ</button>
+
+        </section>
+
+        <section class="quiz-screen hidden">
+
+            <!-- Schermata di gioco -->
+
+            <div class="question-container">
+
+                <!-- 1: attack on titan --> 
+                <div class="question">
+
+                    <p class="question-number">01 / 10</p>
+                    <progress value="1" max="10"></progress>
+
+                    <h2>Chi è il comandante del Corpo di Ricerca all'inizio della serie?</h2>
+
+                    <ul class="answer-list">
+                        <li>Levi Ackerman</li>
+                        <li class="correct">Erwin Smith</li> <!-- Risposta corretta -->
+                        <li>Hange Zoe</li>
+                        <li>Jean Kirstein</li>
+                    </ul>
+
+                </div>
+
+                <!-- 2: my hero academia -->
+                <div class="question hidden">
+
+                    <p class="question-number">02 / 10</p>
+                    <progress value="2" max="10"></progress>
+
+                    <h2>Quale studente della classe 1-A viene rapito dalla Lega dei Villain durante l'attacco al campo estivo?</h2>
+
+                    <ul class="answer-list">
+                        <li>Shoto Todoroki</li>
+                        <li class="correct">Katsuki Bakugo</li> <!-- Risposta corretta -->
+                        <li>Eijiro Kirishima</li>
+                        <li>Tenya Iida</li>
+                    </ul>
+
+                </div>
+
+                <!-- 3: demon slayer -->
+                <div class="question hidden">
+
+                    <p class="question-number">03 / 10</p>
+                    <progress value="3" max="10"></progress>
+
+                    <h2>Chi incontra Tanjiro per primo durante il suo viaggio: Inosuke o Zenitsu?</h2>
+
+                    <ul class="answer-list">
+                        <li>Inosuke Hashibira</li>
+                        <li class="correct">Zenitsu Agatsuma</li> <!-- Risposta corretta -->
+                        <li>Li incontra nello stesso momento</li>
+                        <li>Nessuno dei due</li>
+                    </ul>
+
+                </div>
+
+                <!-- 4: jjk -->
+                <div class="question hidden">
+
+                    <p class="question-number">04 / 10</p>
+                    <progress value="4" max="10"></progress>
+
+                    <h2>Qual è la tecnica maledetta innata di Megumi Fushiguro?</h2>
+
+                    <ul class="answer-list">
+                        <li>Cursed Speech</li>
+                        <li class="correct">Ten Shadows Technique</li> <!-- Risposta corretta -->
+                        <li>Limitless</li>
+                        <li>Blood Manipulation</li>
+                    </ul>
+
+                </div>
+
+                <!-- 5: one piece -->
+                <div class="question hidden">
+
+                    <p class="question-number">05 / 10</p>
+                    <progress value="5" max="10"></progress>
+
+                    <h2>Quale dei seguenti personaggi NON faceva parte della Flotta dei Sette prima del timeskip?</h2>
+
+                    <ul class="answer-list">
+                        <li>Crocodile</li>
+                        <li>Gecko Moria</li>
+                        <li>Donquixote Doflamingo</li>
+                        <li class="correct">Trafalgar Law</li> <!-- Risposta corretta -->
+                    </ul>
+
+                </div>
+
+                <!-- 6: naruto -->
+                <div class="question hidden">
+
+                    <p class="question-number">06 / 10</p>
+                    <progress value="6" max="10"></progress>
+
+                    <h2>Quale dei tre Sannin Leggendari è diventato il maestro di Sakura durante il timeskip?</h2>
+
+                    <ul class="answer-list">
+                        <li>Jiraiya</li>
+                        <li>Orochimaru</li>
+                        <li class="correct">Tsunade</li> <!-- Risposta corretta -->
+                        <li>Kakashi</li>
+                    </ul>
+
+                </div>
+
+                <!-- 7: death note -->
+                <div class="question hidden">
+
+                    <p class="question-number">07 / 10</p>
+                    <progress value="7" max="10"></progress>
+
+                    <h2>Cosa succede se il nome di una persona viene scritto nel Death Note senza specificare la causa della morte?</h2>
+
+                    <ul class="answer-list">
+                        <li class="correct">Muore per arresto cardiaco dopo 40 secondi</li> <!-- Risposta corretta -->
+                        <li>Muore per arresto cardiaco dopo 6 minuti e 40 secondi</li>
+                        <li>Muore per una causa naturale compatibile con la sua salute</li>
+                        <li>La causa della morte viene scelta casualmente dallo Shinigami</li>
+                    </ul>
+
+                </div>
+
+                <!-- 8: dragon ball -->
+                <div class="question hidden">
+
+                    <p class="question-number">08 / 10</p>
+                    <progress value="8" max="10"></progress>
+
+                    <h2>Quale trasformazione raggiunge Gohan per la prima volta durante lo scontro con Cell?</h2>
+
+                    <ul class="answer-list">
+                        <li class="correct">Super Saiyan 2</li> <!-- Risposta corretta -->
+                        <li>Super Saiyan 3</li>
+                        <li>Super Saiyan Full Power</li>
+                        <li>Super Saiyan God</li>
+                    </ul>
+
+                </div>
+
+                <!-- 9: frieren -->
+                <div class="question hidden">
+
+                    <p class="question-number">09 / 10</p>
+                    <progress value="9" max="10"></progress>
+
+                    <h2>Quale magia utilizza Fern principalmente durante i combattimenti?</h2>
+
+                    <ul class="answer-list">
+                        <li class="correct">Zoltraak</li> <!-- Risposta corretta -->
+                        <li>Reelseiden</li>
+                        <li>Jilwer</li>
+                        <li>Vollzanbel</li>
+                    </ul>
+
+                </div>
+
+                
+                <!-- 10: solo leveling -->
+                <div class="question hidden">
+
+                    <p class="question-number">10 / 10</p>
+                    <progress value="10" max="10"></progress>
+
+                    <h2>Qual è il grado di Hunter di Sung Jinwoo all'inizio della serie?</h2>
+
+                    <ul class="answer-list">
+                        <li>Grado D</li>
+                        <li class="correct">Grado E</li> <!-- Risposta corretta -->
+                        <li>Grado C</li>
+                        <li>Grado F</li>
+                    </ul>
+
+                </div>
+
+            </div>
+            
+            <div class="feedback-container">
+                <!-- Messaggio corretto/sbagliato e pulsante NEXT -->
+                <p class="correct-feedback">Corretto!</p>
+                <p class="wrong-feedback">Sbagliato!</p>
+
+                <button class="next-button">NEXT</button>
+            </div>
+
+        </section>
+
+        <section class="result-screen hidden">
+
+            <!-- Schermata finale -->
+
+            <h2>QUIZ COMPLETATO!</h2>
+            <p>Il tuo punteggio:</p>
+            <p class="final-score">8 / 10</p>
+            <button class="primary-button">RIPROVA</button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

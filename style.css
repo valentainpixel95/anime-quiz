@@ -1,0 +1,234 @@
+
+:root {
+    --bg-color: #141414;
+    --card-color: #242424;
+    --accent-color: #B08D45;
+    --text-color: #E8E5DE;
+    --accent-hover: #C5A45E;
+    --card-answer-bg: #333333;
+    --card-answer-hover: #444444;
+}
+
+/* ==============================
+   GLOBAL
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+h1, h2 {
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+button {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ==============================
+   SCREEN MANAGEMENT
+============================== */
+
+.start-screen,
+.quiz-screen,
+.result-screen {
+    width: 100%;
+    max-width: 600px;
+    background-color: var(--card-color);
+    padding: 30px;
+    border-radius: 16px;
+    margin: 0 auto;
+}
+
+/* JavaScript userà questa classe per nascondere le schermate */
+.hidden {
+    display: none;
+}
+
+/* ==============================
+   SHARED BUTTONS
+============================== */
+
+.primary-button {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.primary-button:hover {
+    background-color: var(--accent-hover);
+}
+
+/* ==============================
+   START SCREEN
+============================== */
+
+.start-screen {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.start-screen p {
+    text-align: center;
+    font-size: 15px;
+}
+
+/* ==============================
+   QUIZ SCREEN
+============================== */
+
+.question-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.question {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+
+
+.question-number {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent-color);
+}
+
+.question h2 {
+    font-size: 20px;
+}
+
+.question progress {
+    width: 100%;
+    height: 12px;
+    align-self: center;
+    accent-color: var(--accent-color);
+    margin-top: -12px;
+}
+
+.answer-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+}
+
+.answer-list li {
+    width: calc(50% - 6px);
+    padding: 16px;
+    background-color: var(--card-answer-bg);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 500;
+}
+
+.answer-list li:hover {
+    background-color: var(--card-answer-hover);
+}
+
+.feedback-container {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.correct-feedback,
+.wrong-feedback {
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.correct-feedback {
+    background-color: #244A32;
+    color: #8FD5A5;
+}
+
+.wrong-feedback {
+    background-color: #4A2424;
+    color: #E89A9A;
+}
+
+.next-button {
+    background-color: transparent;
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.next-button:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+}
+
+/* ==============================
+   RESULT SCREEN
+============================== */
+
+.result-screen {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.result-screen h2 {
+    font-size: 24px;
+    color: var(--accent-color);
+}
+
+.result-screen p {
+    font-size: 16px;
+}
+
+.final-score {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+
+.hidden {
+    display: none;
+}
+
+.correct-feedback,
+.wrong-feedback {
+    display: none;
+}
